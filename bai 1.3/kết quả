@@ -1,0 +1,6 @@
+nó in ra:
+    Xin chào, mình là
+    Xin chào, mình là
+>
+giải thích
+cả hai chỗ đều sử dụng "function" và "arrow function" sai cách lấy this
